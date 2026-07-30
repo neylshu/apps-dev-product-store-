@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="neilbasilisco1 is a lightweight product store activity with dynamic JS-rendered items and a purchase cart." />
+  <title>neilbasilisco1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Comment your first name and first letter of your last name in the GClass Activity if you read this. -->
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-title">neilbasilisco1</span>
+        <p class="brand-subtitle">A clean, modern frontend shop that uses JavaScript data to build every product card.</p>
+      </div>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#checkout">Purchase</a>
+      </nav>
+    </header>
+
+    <main class="main-layout">
+      <div class="content-column">
+        <section id="home" class="hero-panel">
+          <div class="hero-copy">
+            <span class="eyebrow">Shop activity</span>
+            <h1>Build a polished product store experience.</h1>
+            <p>Products are stored in JavaScript objects, rendered by loops, and added to the cart with event listeners. The purchase slot shows the current total instantly.</p>
+          </div>
+          <div class="hero-media">
+            <img src="https://images.unsplash.com/photo-1523475496153-3d6ccf565286?auto=format&fit=crop&w=900&q=80" alt="Boutique storefront display" />
+          </div>
+        </section>
+
+        <section id="shop" class="panel shop-panel">
+          <div class="section-header">
+            <div>
+              <h2>Shop Items</h2>
+              <p>Every item card is created from the product array using JavaScript.</p>
+            </div>
+          </div>
+          <div id="product-list" class="product-grid"></div>
+        </section>
+
+        <section id="images" class="panel images-panel">
+          <div class="section-header">
+            <div>
+              <h2>Image Slot</h2>
+              <p>Preview products visually and add them to the cart directly from these image cards.</p>
+            </div>
+          </div>
+          <div id="image-gallery" class="image-grid"></div>
+        </section>
+      </div>
+
+      <aside id="checkout" class="panel checkout-panel">
+        <div class="section-header">
+          <div>
+            <h2>Purchase Slot</h2>
+            <p>The cart updates instantly when items are added from the shop or image gallery.</p>
+          </div>
+        </div>
+        <ul id="cart-list" class="cart-list"></ul>
+        <div class="checkout-summary">
+          <div class="summary-item">
+            <span>Items</span>
+            <strong id="item-count">0</strong>
+          </div>
+          <div class="summary-item">
+            <span>Total</span>
+            <strong id="total-label">₱0</strong>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
